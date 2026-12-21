@@ -28,7 +28,7 @@ export default function Hero({
         setGroomTyped(groom.name.slice(0, i).split(" ")[0]);
         if (i >= groom.name.length) window.clearInterval(groomInterval);
       }, 74);
-    }, 420);
+    }, 1620);
 
     brideTimer = window.setTimeout(() => {
       let i = 0;
@@ -37,7 +37,7 @@ export default function Hero({
         setBrideTyped(bride.name.slice(0, i).split(" ")[0]);
         if (i >= bride.name.length) window.clearInterval(brideInterval);
       }, 74);
-    }, 1620);
+    }, 420);
 
     return () => {
       window.clearTimeout(groomTimer);
@@ -73,21 +73,6 @@ export default function Hero({
             </span>
             <p className="hero-kicker">Together with their families</p>
             <h1 className="hero-names">
-              <span className="hero-name mb-4" aria-label={groom.name}>
-                {letters(groomTyped)}
-              </span>
-              <span
-                className={`hero-parents ${active ? "fade-up" : "pre-fade"}`}
-                style={{ animationDelay: ".15s" }}
-              >
-                Son of {groom.parents}
-              </span>
-              <span
-                className={`hero-amp ${active ? "fade-up" : "pre-fade"}`}
-                style={{ animationDelay: ".3s" }}
-              >
-                &amp;
-              </span>
               <span
                 className="hero-name hero-bride mb-4"
                 aria-label={bride.name}
@@ -96,9 +81,24 @@ export default function Hero({
               </span>
               <span
                 className={`hero-parents ${active ? "fade-up" : "pre-fade"}`}
-                style={{ animationDelay: ".55s" }}
+                style={{ animationDelay: ".20s" }}
               >
                 Daughter of {bride.parents}
+              </span>
+              <span
+                className={`hero-amp ${active ? "fade-up" : "pre-fade"}`}
+                style={{ animationDelay: ".3s" }}
+              >
+                &amp;
+              </span>
+              <span className="hero-name mb-4" aria-label={groom.name}>
+                {letters(groomTyped)}
+              </span>
+              <span
+                className={`hero-parents ${active ? "fade-up" : "pre-fade"}`}
+                style={{ animationDelay: ".40s" }}
+              >
+                Son of {groom.parents}
               </span>
             </h1>
             <p

@@ -6,14 +6,7 @@ export type FunctionItem = {
   place: string;
   dress: string;
   swatch?: string;
-  scene:
-    | "mehendi"
-    | "haldi"
-    | "mayan"
-    | "sehra"
-    | "sangeet"
-    | "carnival"
-    | "wedding";
+  scene: "haldi" | "sangeet" | "carnival" | "wedding";
   image: string;
   art: [string, string];
 };
@@ -36,49 +29,16 @@ export const bride = {
 
 export const functions: FunctionItem[] = [
   {
-    name: "Mehendi",
-    day: "Thursday",
-    date: "14 January 2027",
-    time: "Evening",
-    place: "Home, Juni Shukrawari",
-    dress: "Traditional",
-    scene: "mehendi",
-    image: "/events/mahendi.jpg",
-    art: ["#5b3324", "#8f5a38"],
-  },
-  {
     name: "Haldi",
-    day: "Friday",
-    date: "15 January 2027",
-    time: "Evening",
-    place: "Home, Juni Shukrawari",
+    day: "Sunday",
+    date: "17 January 2027",
+    time: "Morning",
+    place: "Mangli Lake Farm",
     dress: "Yellow Traditionals",
     swatch: "#e6b93f",
     scene: "haldi",
     image: "/events/haldi.jpg",
     art: ["#b07a1c", "#e2b04a"],
-  },
-  {
-    name: "Mayan",
-    day: "Saturday",
-    date: "16 January 2027",
-    time: "Afternoon",
-    place: "Home, Juni Shukrawari",
-    dress: "Casual formal or traditional",
-    scene: "mayan",
-    image: "/events/mayan.jpg",
-    art: ["#6e1f2f", "#9c4351"],
-  },
-  {
-    name: "Sehra Bandhan",
-    day: "Saturday",
-    date: "16 January 2027",
-    time: "Evening",
-    place: "Home, Juni Shukrawari",
-    dress: "Traditional",
-    scene: "sehra",
-    image: "/events/sehraBandhan.jpg",
-    art: ["#43101d", "#78293a"],
   },
   {
     name: "Sangeet",
@@ -95,7 +55,7 @@ export const functions: FunctionItem[] = [
     name: "Carnival",
     day: "Monday",
     date: "18 January 2027",
-    time: "Afternoon",
+    time: "Morning",
     place: "Mangli Lake Farm",
     dress: "Indo-western",
     scene: "carnival",
