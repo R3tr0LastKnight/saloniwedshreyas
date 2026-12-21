@@ -253,38 +253,38 @@ export function SectionTitle({
 function Scene({ scene }: { scene: FunctionItem["scene"] }) {
   const stroke = "rgba(248, 232, 199, .82)";
   switch (scene) {
-    case "mehendi":
-      return (
-        <g
-          fill="none"
-          stroke={stroke}
-          strokeLinecap="round"
-          strokeLinejoin="round"
-        >
-          <path
-            d="M118 190c-8-22-6-42 4-58 8-13 10-27 5-41 14 6 22 18 22 33 0 8-2 14-6 20 11 5 17 15 17 26 0 14-9 24-23 24h-8"
-            strokeWidth="1.3"
-          />
-          <path
-            d="M132 106c8-8 15-8 21 0M124 128c6-5 12-6 18-2M119 156c8-6 16-6 24 0M122 176c7-5 14-5 21 0"
-            strokeWidth="1"
-            opacity=".7"
-          />
-          <path
-            d="M190 96c-16 0-28 12-28 27 0 17 15 27 31 22 8-3 13-9 15-17"
-            strokeWidth="1"
-          />
-          <circle cx="178" cy="118" r="4" strokeWidth="1" />
-          <circle cx="86" cy="70" r="2" fill={stroke} stroke="none" />
-          <circle cx="102" cy="56" r="1.4" fill={stroke} stroke="none" />
-          <circle cx="215" cy="150" r="1.6" fill={stroke} stroke="none" />
-          <path
-            d="M62 150c14-10 26-24 34-40M58 168c18-12 30-26 38-42"
-            strokeWidth=".7"
-            opacity=".45"
-          />
-        </g>
-      );
+    // case "mehendi":
+    //   return (
+    //     <g
+    //       fill="none"
+    //       stroke={stroke}
+    //       strokeLinecap="round"
+    //       strokeLinejoin="round"
+    //     >
+    //       <path
+    //         d="M118 190c-8-22-6-42 4-58 8-13 10-27 5-41 14 6 22 18 22 33 0 8-2 14-6 20 11 5 17 15 17 26 0 14-9 24-23 24h-8"
+    //         strokeWidth="1.3"
+    //       />
+    //       <path
+    //         d="M132 106c8-8 15-8 21 0M124 128c6-5 12-6 18-2M119 156c8-6 16-6 24 0M122 176c7-5 14-5 21 0"
+    //         strokeWidth="1"
+    //         opacity=".7"
+    //       />
+    //       <path
+    //         d="M190 96c-16 0-28 12-28 27 0 17 15 27 31 22 8-3 13-9 15-17"
+    //         strokeWidth="1"
+    //       />
+    //       <circle cx="178" cy="118" r="4" strokeWidth="1" />
+    //       <circle cx="86" cy="70" r="2" fill={stroke} stroke="none" />
+    //       <circle cx="102" cy="56" r="1.4" fill={stroke} stroke="none" />
+    //       <circle cx="215" cy="150" r="1.6" fill={stroke} stroke="none" />
+    //       <path
+    //         d="M62 150c14-10 26-24 34-40M58 168c18-12 30-26 38-42"
+    //         strokeWidth=".7"
+    //         opacity=".45"
+    //       />
+    //     </g>
+    //   );
     case "haldi":
       return (
         <g fill="none" stroke={stroke} strokeLinecap="round">
@@ -332,61 +332,61 @@ function Scene({ scene }: { scene: FunctionItem["scene"] }) {
           <path d="M74 186c10-8 26-8 38 0" strokeWidth="1" opacity=".6" />
         </g>
       );
-    case "mayan":
-      return (
-        <g fill="none" stroke={stroke} strokeLinecap="round">
-          <path d="M72 188V96h78v92M62 96h98" strokeWidth="1.2" />
-          <path d="M86 188v-72m50 72v-72" strokeWidth=".7" opacity=".55" />
-          <path d="M62 96c10-18 38-26 49-26s39 8 49 26" strokeWidth="1.1" />
-          <path d="M92 132h38v30c-12 8-26 8-38 0v-30Z" strokeWidth="1" />
-          <path d="M111 132v30m-19-15h38" strokeWidth=".7" opacity=".6" />
-          <path
-            d="M160 70c0 10-4 18-10 24m-80-24c0 10 4 18 10 24"
-            strokeWidth=".8"
-            opacity=".5"
-          />
-          <g fill={stroke} stroke="none" opacity=".85">
-            {[0, 1, 2, 3, 4, 5, 6].map((i) => (
-              <circle key={i} cx={62 + i * 16} cy={96 + (i % 2) * 7} r="3" />
-            ))}
-          </g>
-        </g>
-      );
-    case "sehra":
-      return (
-        <g fill="none" stroke={stroke} strokeLinecap="round">
-          <path
-            d="M66 118c0-26 22-44 46-44s46 18 46 44c0 8-6 12-14 10-8 14-20 22-32 22s-24-8-32-22c-8 2-14-2-14-10Z"
-            strokeWidth="1.2"
-          />
-          <path
-            d="M84 118c8-12 18-18 28-18s20 6 28 18M78 126c10 10 22 16 34 16s24-6 34-16"
-            strokeWidth=".8"
-            opacity=".6"
-          />
-          <path
-            d="M112 74c5-12 11-20 18-26 6 6 10 14 11 23 5-3 9-7 12-12 1 16-4 28-14 36"
-            strokeWidth="1.1"
-          />
-          <path
-            d="M112 74c-5-10-11-17-18-22-5 6-8 12-9 19"
-            strokeWidth=".9"
-            opacity=".7"
-          />
-          <circle cx="112" cy="86" r="4" strokeWidth="1" />
-          <path
-            d="M78 166h68"
-            strokeWidth=".8"
-            strokeDasharray="2 5"
-            opacity=".6"
-          />
-          <g fill={stroke} stroke="none" opacity=".8">
-            <circle cx="70" cy="58" r="1.5" />
-            <circle cx="150" cy="50" r="1.2" />
-            <circle cx="164" cy="78" r="1" />
-          </g>
-        </g>
-      );
+    // case "mayan":
+    //   return (
+    //     <g fill="none" stroke={stroke} strokeLinecap="round">
+    //       <path d="M72 188V96h78v92M62 96h98" strokeWidth="1.2" />
+    //       <path d="M86 188v-72m50 72v-72" strokeWidth=".7" opacity=".55" />
+    //       <path d="M62 96c10-18 38-26 49-26s39 8 49 26" strokeWidth="1.1" />
+    //       <path d="M92 132h38v30c-12 8-26 8-38 0v-30Z" strokeWidth="1" />
+    //       <path d="M111 132v30m-19-15h38" strokeWidth=".7" opacity=".6" />
+    //       <path
+    //         d="M160 70c0 10-4 18-10 24m-80-24c0 10 4 18 10 24"
+    //         strokeWidth=".8"
+    //         opacity=".5"
+    //       />
+    //       <g fill={stroke} stroke="none" opacity=".85">
+    //         {[0, 1, 2, 3, 4, 5, 6].map((i) => (
+    //           <circle key={i} cx={62 + i * 16} cy={96 + (i % 2) * 7} r="3" />
+    //         ))}
+    //       </g>
+    //     </g>
+    //   );
+    // case "sehra":
+    //   return (
+    //     <g fill="none" stroke={stroke} strokeLinecap="round">
+    //       <path
+    //         d="M66 118c0-26 22-44 46-44s46 18 46 44c0 8-6 12-14 10-8 14-20 22-32 22s-24-8-32-22c-8 2-14-2-14-10Z"
+    //         strokeWidth="1.2"
+    //       />
+    //       <path
+    //         d="M84 118c8-12 18-18 28-18s20 6 28 18M78 126c10 10 22 16 34 16s24-6 34-16"
+    //         strokeWidth=".8"
+    //         opacity=".6"
+    //       />
+    //       <path
+    //         d="M112 74c5-12 11-20 18-26 6 6 10 14 11 23 5-3 9-7 12-12 1 16-4 28-14 36"
+    //         strokeWidth="1.1"
+    //       />
+    //       <path
+    //         d="M112 74c-5-10-11-17-18-22-5 6-8 12-9 19"
+    //         strokeWidth=".9"
+    //         opacity=".7"
+    //       />
+    //       <circle cx="112" cy="86" r="4" strokeWidth="1" />
+    //       <path
+    //         d="M78 166h68"
+    //         strokeWidth=".8"
+    //         strokeDasharray="2 5"
+    //         opacity=".6"
+    //       />
+    //       <g fill={stroke} stroke="none" opacity=".8">
+    //         <circle cx="70" cy="58" r="1.5" />
+    //         <circle cx="150" cy="50" r="1.2" />
+    //         <circle cx="164" cy="78" r="1" />
+    //       </g>
+    //     </g>
+    //   );
     case "sangeet":
       return (
         <g fill="none" stroke={stroke} strokeLinecap="round">

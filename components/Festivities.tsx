@@ -13,13 +13,6 @@ function Glyph({ scene }: { scene: FunctionItem["scene"] }) {
     strokeLinejoin: "round" as const,
   };
   switch (scene) {
-    case "mehendi":
-      return (
-        <svg viewBox="0 0 24 24" {...common}>
-          <path d="M12 3c3 4 5 7 5 10a5 5 0 0 1-10 0c0-3 2-6 5-10Z" />
-          <path d="M12 8v9M9 12c1 1 2 1.5 3 1.5S14 13 15 12" />
-        </svg>
-      );
     case "haldi":
       return (
         <svg viewBox="0 0 24 24" {...common}>
@@ -31,20 +24,6 @@ function Glyph({ scene }: { scene: FunctionItem["scene"] }) {
               transform={`rotate(${i * 45} 12 12)`}
             />
           ))}
-        </svg>
-      );
-    case "mayan":
-      return (
-        <svg viewBox="0 0 24 24" {...common}>
-          <path d="M5 20V9h14v11M3 9h18M9 20v-6h6v6M8 9c0-3 2-5 4-5s4 2 4 5" />
-          <path d="M12 4v2" />
-        </svg>
-      );
-    case "sehra":
-      return (
-        <svg viewBox="0 0 24 24" {...common}>
-          <path d="M4 13c2-5 5-7 8-7s6 2 8 7c-1 2-3 3-4 1-1 2-3 3-4 1-1 2-3 3-4 1-1 2-3 1-4-1Z" />
-          <path d="M12 6c1-3 3-4 5-5M12 6C11 4 9 3 7 3" />
         </svg>
       );
     case "sangeet":
